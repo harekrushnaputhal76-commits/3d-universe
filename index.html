@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <meta name="description" content="Explore interactive 3D models and build a better study routine with 3D Universe.">
+    <title>3D Universe — Learn by exploring</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="3D Universe home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>3D <strong>Universe</strong></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#explore">Explore</a>
+        <a class="nav-link" href="#study-guide">Study guide</a>
+      </nav>
+      <a class="profile-link" href="#notes"><span class="profile-avatar">S</span><span>My study space</span></a>
+    </header>
+
+    <main>
+      <section class="welcome" id="explore" aria-labelledby="welcome-title">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span class="status-dot"></span> YOUR SPACE TO DISCOVER</p>
+          <h1 id="welcome-title">Big ideas, made<br><span>easy to explore.</span></h1>
+          <p class="welcome-description">Take a closer look at the things you’re learning. Turn, explore, and understand one idea at a time.</p>
+          <a class="primary-link" href="#model-library">Find a model <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="welcome-orbit orbit-one"></div>
+          <div class="welcome-orbit orbit-two"></div>
+          <div class="welcome-planet"></div>
+          <span class="welcome-star star-one">✳</span>
+          <span class="welcome-star star-two">✦</span>
+          <span class="welcome-star star-three">·</span>
+        </div>
+      </section>
+
+      <section class="learning-layout" aria-label="Model library and learning space">
+        <aside class="library-panel" id="model-library" aria-labelledby="library-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">PICK A TOPIC</p>
+              <h2 id="library-title">Model library</h2>
+            </div>
+            <span class="model-count" id="model-count">05</span>
+          </div>
+          <label class="search-box">
+            <span class="visually-hidden">Search models</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="model-search" type="search" placeholder="Search a topic..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="category-list" role="group" aria-label="Filter models by subject">
+            <button class="category-button selected" type="button" data-category="All" aria-pressed="true">All topics <span>05</span></button>
+            <button class="category-button" type="button" data-category="Science" aria-pressed="false">Science <span>04</span></button>
+            <button class="category-button" type="button" data-category="Geometry" aria-pressed="false">Geometry <span>01</span></button>
+          </div>
+          <div class="model-list" id="model-list" aria-label="Available models"></div>
+          <p class="library-footnote"><span aria-hidden="true">✦</span> New things to explore, at your own pace.</p>
+        </aside>
+
+        <section class="study-area" aria-label="Selected model study area">
+          <article class="viewer-card" aria-labelledby="model-title">
+            <div class="viewer-header">
+              <div>
+                <p class="eyebrow" id="model-subject">SCIENCE · EARTH &amp; SPACE</p>
+                <h2 id="model-title">Our home, Earth</h2>
+              </div>
+              <button class="icon-button reset-button" id="reset-view" type="button" aria-label="Reset model view" title="Reset view">↻</button>
+            </div>
+            <div class="model-stage" id="model-stage" role="img" tabindex="0" aria-label="Interactive 3D model of Earth. Drag or use arrow keys to rotate.">
+              <div class="stage-grid" aria-hidden="true"></div>
+              <div class="stage-glow" aria-hidden="true"></div>
+              <div class="model-art earth-art" id="model-art" aria-hidden="true">
+                <div class="earth-sphere">
+                  <span class="continent continent-one"></span>
+                  <span class="continent continent-two"></span>
+                  <span class="continent continent-three"></span>
+                  <span class="earth-shine"></span>
+                </div>
+                <span class="earth-moon"></span>
+              </div>
+              <span class="stage-label label-top" id="stage-label-top">ATMOSPHERE</span>
+              <span class="stage-label label-bottom" id="stage-label-bottom">OUR BLUE PLANET</span>
+              <span class="drag-hint"><span aria-hidden="true">↔</span> DRAG TO EXPLORE</span>
+            </div>
+            <div class="viewer-footer">
+              <div class="model-meta"><span class="meta-icon" id="meta-icon" aria-hidden="true">◉</span><span id="model-caption">A living world, seen from a new angle.</span></div>
+              <span class="viewer-index" id="viewer-index">01 <span>/ 05</span></span>
+            </div>
+          </article>
+
+          <section class="lesson-card" id="study-guide" aria-labelledby="lesson-title">
+            <div class="lesson-heading">
+              <div>
+                <p class="eyebrow">A LITTLE FIELD GUIDE</p>
+                <h2 id="lesson-title">Get to know Earth</h2>
+              </div>
+              <span class="lesson-time">3 MIN READ</span>
+            </div>
+            <p class="lesson-intro" id="lesson-intro">Our planet is a constantly moving system. Look closely at its layers and the pieces that make life possible.</p>
+            <div class="lesson-points" id="lesson-points">
+              <div class="lesson-point"><span class="point-number">01</span><p><strong>Find the atmosphere.</strong> This thin layer of gases surrounds Earth and helps protect life on the surface.</p></div>
+              <div class="lesson-point"><span class="point-number">02</span><p><strong>Look for the oceans.</strong> Water covers about 71% of Earth’s surface and connects ecosystems around the globe.</p></div>
+            </div>
+            <div class="check-card">
+              <div class="check-copy"><span class="check-icon" aria-hidden="true">?</span><p id="check-question">Quick check: What percentage of Earth’s surface is covered by water?</p></div>
+              <button class="text-button" id="reveal-answer" type="button" aria-expanded="false">Reveal answer <span aria-hidden="true">↗</span></button>
+              <p class="check-answer" id="check-answer" hidden>About 71% of Earth’s surface is covered by water.</p>
+            </div>
+          </section>
+
+          <section class="notes-card" id="notes" aria-labelledby="notes-title">
+            <div class="notes-heading">
+              <div><p class="eyebrow">MAKE IT YOURS</p><h2 id="notes-title">Study notes</h2></div>
+              <span class="save-status" id="save-status" aria-live="polite">Saved on this device</span>
+            </div>
+            <label class="visually-hidden" for="study-notes">Your notes for this model</label>
+            <textarea id="study-notes" rows="3" placeholder="Write down a question, a useful fact, or something you want to remember..."></textarea>
+          </section>
+        </section>
+      </section>
+    </main>
+    <footer class="page-footer"><span>3D Universe</span><span>Curiosity looks good on you. Keep exploring. <span aria-hidden="true">✦</span></span></footer>
+  </body>
+</html>
